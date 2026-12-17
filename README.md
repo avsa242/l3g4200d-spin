@@ -1,5 +1,6 @@
 # l3g4200d-spin 
 ---------------
+**NOTE: This driver is no longer maintained. Support for the L3G4200D was added to the [L3GD20H driver](https://github.com/avsa242/l3gd20h-spin).**
 
 This is a P8X32A/Propeller driver object for the STMicroelectronics L3G4200D 3DoF Gyroscope
 
